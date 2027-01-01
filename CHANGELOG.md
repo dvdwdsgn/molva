@@ -1,5 +1,25 @@
 # Что нового в Молве · What’s new in Molva
 
+## 1.0b9
+
+### Русский
+- **Расшифровку можно править прямо в Молве.** Она открывается в том же окне, а изменения сохраняются сами.
+- **Неверное имя исправляется сразу во всём тексте.** Выделите слово, нажмите на него правой кнопкой и выберите «Исправить во всём тексте». Его можно сразу запомнить в словаре.
+- **Проверка текста.** Модель находит ошибки распознавания и показывает списком, а вы принимаете или пропускаете. Сама она ничего не меняет.
+- **Видно, сколько осталось**, и пока Молва различает голоса.
+- **Кнопки моделей стоят на одних местах**, а удаление модели переехало под «i».
+- **Условия и лицензии** открываются внутри Молвы.
+- **У окна появились пределы размера**: строки не сжимаются и не растягиваются на весь экран.
+
+### English
+- **Edit transcripts right in Molva.** They open in the same window and changes are saved automatically.
+- **Fix a misheard name everywhere at once.** Select the word, right-click it and choose “Fix Everywhere”. You can add it to the dictionary at the same time.
+- **Proofreading.** The model finds recognition mistakes and lists them for you to accept or skip. It changes nothing on its own.
+- **Time left is shown** while Molva is telling voices apart, too.
+- **Model buttons line up**, and deleting a model has moved under the “i” button.
+- **Terms and licenses** open inside Molva.
+- **The window has size limits**, so lines no longer get squeezed or stretched across the screen.
+
 ## 1.0b8
 
 ### Русский
