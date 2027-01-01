@@ -1,5 +1,43 @@
 # Что нового в Молве · What’s new in Molva
 
+## 1.0b10
+
+### Русский
+- **Молва слушает только правые ⌥ и ⌘**, поэтому не мешает привычным сочетаниям левой рукой. Если левые нужны, включите «Левые ⌥ и ⌘ тоже» в настройках.
+- **Условия и лицензии** читаются как обычный текст: без рваных строк, с ровными отступами и сначала на вашем языке.
+- **Кнопка «Назад»** снова круглая.
+- **Вкладка «Перевод».** Здесь все новые переводы вместе с тем, что было сказано, и поле, чтобы перевести текст без голоса. Перевод можно найти по любому из двух языков.
+- **«Обзор» полезнее:** слова за неделю и сравнение с прошлой, какой клавишей что вызвать и в каких программах вы диктуете чаще.
+- **Скачать можно любую модель правки.** Слишком большие для вашего Mac помечены «Не для этого Mac».
+- **Вкладки разложены по группам:** что уже надиктовано, работа с текстом и записями, настройка качества.
+- **Раздел «Molva Pro»:** преимущества с плюшевым героем Молвы и примерами, сравнение с бесплатной версией и место для ключа. В бете Pro открыт всем, а после неё будет доступен после покупки.
+- **Сочетания клавиш нарисованы клавишами**, как на клавиатуре: сразу видно, что нажимать.
+- **«Настройки» разложены заново:** диктовка, перевод, текст, звук, история, разрешения.
+- **Срок хранения текстов:** неделя, месяц, 3 месяца, год или всегда. Расшифровки файлов по сроку не удаляются.
+- **Копию текста можно оставлять в буфере обмена**, даже когда он вставился сам.
+- **Переключатели, кружки выбора, списки и подписи одного размера** во всех разделах.
+- **Переключатели и кнопки стоят посередине строки**, если в ней до двух строк текста.
+- **Нажимать можно на всю строку**, а не только на переключатель или кружок в ней.
+- **Правка на этом Mac быстрее** примерно на четверть, а модели Gemma занимают меньше памяти. Сам текст не изменился.
+
+### English
+- **Molva listens only to the right ⌥ and ⌘**, so your usual left-hand shortcuts aren’t affected. If you need the left ones, turn on “Left ⌥ and ⌘ too” in Settings.
+- **Terms and licenses** read like normal text: no broken lines, even indents, your language first.
+- **The Back button** is round again.
+- **Translation tab.** It keeps all new translations next to what was said and has a field to translate text without speaking. Search works in both languages.
+- **A more useful Overview:** words this week compared with the last one, which key does what, and the apps you dictate in most.
+- **Any editing model can be downloaded.** Those too big for your Mac are marked “Not for This Mac”.
+- **Tabs are grouped:** what you’ve dictated, work with text and recordings, and quality settings.
+- **Molva Pro section:** benefits shown by Molva’s plush character, with examples, a comparison with the free version and a place for your key. Pro is open to everyone in the beta and will be available after purchase once it ends.
+- **Shortcuts are drawn as keys**, just like on your keyboard, so you can see what to press.
+- **Settings are reorganized:** dictation, translation, text, sound, history, permissions.
+- **Choose how long to keep texts:** a week, a month, 3 months, a year or forever. File transcripts don’t expire.
+- **Keep a copy on the clipboard**, even when the text was inserted for you.
+- **Switches, radio buttons, menus and captions are the same size** in every section.
+- **Switches and buttons are centered** in rows with up to two lines of text.
+- **Click anywhere in a row**, not just on its switch or radio button.
+- **Editing on this Mac is about a quarter faster**, and Gemma models use less memory. The text itself is the same.
+
 ## 1.0b9
 
 ### Русский

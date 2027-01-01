@@ -19,7 +19,8 @@ Hold a key, speak, release: the text appears at your cursor. Speech is recognize
 - **Dictionary** for names and terms. Correct a word right after it's inserted and Molva remembers it.
 - **History and statistics**, stored only on your Mac.
 - **Optional post-processing**: a language model fixes mistakes and removes "um" and repeats. It runs on your Mac, free and offline, or in the cloud through OpenRouter, OpenAI, Claude or Gemini with your own account. Do it for every dictation or with the Improve button, and edit the instructions if you like. Needs a model or an account, so nothing happens until you add one.
-- **Dictation with translation**: hold **⌘ and ⌥**, speak your language, and the translation is inserted. The same keys work both ways, with 22 languages to choose from. Needs a Gemma 4 model on this Mac or a cloud model.
+- **Dictation with translation**: hold the right **⌘ and ⌥**, speak your language, and the translation is inserted. The same keys work both ways, with 22 languages to choose from. Needs a Gemma 4 model on this Mac or a cloud model.
+- **Translation tab**: every translation next to what was said, plus a field for text without speaking.
 - **One-click updates** right inside the app.
 - Interface in English and Russian.
 
@@ -38,13 +39,13 @@ You need macOS 14 or later and a Mac with an M-series chip.
 
 | Keys | Action |
 |---|---|
-| Hold **⌥** | Record while held |
-| **⌥** twice | Record hands-free; press **⌥** once to stop |
-| Hold **⌘ and ⌥** | Record and insert a translation; press them briefly to go hands-free |
+| Hold the right **⌥** | Record while held |
+| Right **⌥** twice | Record hands-free; press it once to stop |
+| Hold the right **⌘ and ⌥** | Record and insert a translation; press them briefly to go hands-free |
 | **⌃⌥V** | Insert the last text again |
 | **Esc** | Cancel recording |
 
-Say "new line", "new paragraph" or "delete last". You can change the keys in Settings.
+Say "new line", "new paragraph" or "delete last". You can change the keys or turn on the left ⌥ and ⌘ in Settings.
 
 ## Privacy
 
