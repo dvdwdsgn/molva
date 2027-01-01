@@ -1,5 +1,13 @@
 # Что нового в Молве · What’s new in Molva
 
+## 1.0b11
+
+### Русский
+- **Правые ⌥ и ⌘ снова работают.** В 1.0b10 Молва принимала их за левые и не начинала ни диктовку, ни перевод.
+
+### English
+- **The right ⌥ and ⌘ work again.** In 1.0b10 Molva took them for the left ones and started neither dictation nor translation.
+
 ## 1.0b10
 
 ### Русский
