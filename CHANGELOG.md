@@ -1,5 +1,23 @@
 # Что нового в Молве · What’s new in Molva
 
+## 1.0b13
+
+### Русский
+- **Словарь понимает английские названия.** Исправьте «клод» на Claude или «релиз» на release, и Молва запомнит слово. Раньше такие правки часто пропускались.
+- **Плашка снова стеклянная.** Стекло остаётся прозрачным и под длинным текстом, в светлой и тёмной теме.
+- **Одно сочетание для перевода.** Его можно поменять или убрать совсем, а клавиши в настройках видны сразу.
+- **Страница автора.** Откройте «О приложении» → «Автор»: там Threads, где я рассказываю о работе над Молвой.
+
+Ещё окно установки теперь следует теме Mac.
+
+### English
+- **The dictionary understands English names.** Change a word Molva spelled in Russian letters to Claude or release, and it will be remembered. Such edits were often missed before.
+- **The bubble is glass again.** It stays clear under long text too, in both light and dark themes.
+- **One shortcut for translation.** You can change it or remove it, and the keys are now shown right in Settings.
+- **Author page.** Open About → Author to find my Threads, where I write about working on Molva.
+
+Also, the installer window now follows your Mac’s theme.
+
 ## 1.0b12
 
 ### Русский
