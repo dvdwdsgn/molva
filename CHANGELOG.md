@@ -1,5 +1,25 @@
 # Что нового в Молве · What’s new in Molva
 
+## 1.0b12
+
+### Русский
+- **Новый дизайн.** Матовые карточки на фоне с живым узором, жидкое стекло, новые значки и логотип. Всё это в светлой и тёмной теме.
+- **Держать или нажать: выбираете вы.** Говорите, пока держите клавишу, или нажмите в начале и в конце. Молва спросит после первой диктовки.
+- **Язык перевода прямо на плашке.** Нажмите рядом с волной: включить, сменить или выключить перевод можно и посреди записи.
+- **Уведомления macOS.** Готова расшифровка, скачалась модель, вышла новая версия. Советы приходят не чаще раза в неделю, их можно выключить.
+- **Иконки на выбор.** Семь для программы, они открываются за дела, и пять для строки меню: значок движется, пока Молва работает.
+
+Ещё поиск переехал в шапку раздела, режимы программ действуют и на перевод, исправлены мелкие ошибки.
+
+### English
+- **A new design.** Frosted cards over a living pattern, Liquid Glass, new icons and a new logo, in both light and dark themes.
+- **Hold or press: your choice.** Talk while you hold the key, or press it at the start and at the end. Molva asks after your first dictation.
+- **Translation language right in the bubble.** Click next to the wave to turn translation on, switch the language or turn it off, even mid-recording.
+- **macOS notifications.** A transcript is ready, a model has downloaded, a new version is out. Tips come once a week at most, and you can turn them off.
+- **Icons to choose from.** Seven for the app, unlocked as you use it, and five for the menu bar: the icon moves while Molva works.
+
+Also, search moved to the section header, app modes now apply to translations, and small bugs are fixed.
+
 ## 1.0b11
 
 ### Русский
@@ -11,90 +31,58 @@
 ## 1.0b10
 
 ### Русский
-- **Молва слушает только правые ⌥ и ⌘**, поэтому не мешает привычным сочетаниям левой рукой. Если левые нужны, включите «Левые ⌥ и ⌘ тоже» в настройках.
-- **Условия и лицензии** читаются как обычный текст: без рваных строк, с ровными отступами и сначала на вашем языке.
-- **Кнопка «Назад»** снова круглая.
-- **Вкладка «Перевод».** Здесь все новые переводы вместе с тем, что было сказано, и поле, чтобы перевести текст без голоса. Перевод можно найти по любому из двух языков.
-- **«Обзор» полезнее:** слова за неделю и сравнение с прошлой, какой клавишей что вызвать и в каких программах вы диктуете чаще.
-- **Скачать можно любую модель правки.** Слишком большие для вашего Mac помечены «Не для этого Mac».
-- **Вкладки разложены по группам:** что уже надиктовано, работа с текстом и записями, настройка качества.
-- **Раздел «Molva Pro»:** преимущества с плюшевым героем Молвы и примерами, сравнение с бесплатной версией и место для ключа. В бете Pro открыт всем, а после неё будет доступен после покупки.
-- **Сочетания клавиш нарисованы клавишами**, как на клавиатуре: сразу видно, что нажимать.
-- **«Настройки» разложены заново:** диктовка, перевод, текст, звук, история, разрешения.
-- **Срок хранения текстов:** неделя, месяц, 3 месяца, год или всегда. Расшифровки файлов по сроку не удаляются.
-- **Копию текста можно оставлять в буфере обмена**, даже когда он вставился сам.
-- **Переключатели, кружки выбора, списки и подписи одного размера** во всех разделах.
-- **Переключатели и кнопки стоят посередине строки**, если в ней до двух строк текста.
-- **Нажимать можно на всю строку**, а не только на переключатель или кружок в ней.
-- **Правка на этом Mac быстрее** примерно на четверть, а модели Gemma занимают меньше памяти. Сам текст не изменился.
+- **Только правые ⌥ и ⌘.** Молва больше не мешает привычным сочетаниям левой рукой. Вернуть левые можно в настройках.
+- **Вкладка «Перевод».** Все переводы вместе с тем, что было сказано, и поле, чтобы перевести текст без голоса.
+- **Полезный «Обзор».** Слова за неделю, какой клавишей что вызвать и в каких программах вы диктуете чаще.
+- **Раздел «Molva Pro».** Что входит и что останется бесплатным. В бете Pro открыт всем.
+- **Правка быстрее** примерно на четверть, а модели Gemma занимают меньше памяти.
+
+Ещё можно выбрать срок хранения текстов и скачать любую модель правки, настройки разложены понятнее, исправлены мелкие ошибки.
 
 ### English
-- **Molva listens only to the right ⌥ and ⌘**, so your usual left-hand shortcuts aren’t affected. If you need the left ones, turn on “Left ⌥ and ⌘ too” in Settings.
-- **Terms and licenses** read like normal text: no broken lines, even indents, your language first.
-- **The Back button** is round again.
-- **Translation tab.** It keeps all new translations next to what was said and has a field to translate text without speaking. Search works in both languages.
-- **A more useful Overview:** words this week compared with the last one, which key does what, and the apps you dictate in most.
-- **Any editing model can be downloaded.** Those too big for your Mac are marked “Not for This Mac”.
-- **Tabs are grouped:** what you’ve dictated, work with text and recordings, and quality settings.
-- **Molva Pro section:** benefits shown by Molva’s plush character, with examples, a comparison with the free version and a place for your key. Pro is open to everyone in the beta and will be available after purchase once it ends.
-- **Shortcuts are drawn as keys**, just like on your keyboard, so you can see what to press.
-- **Settings are reorganized:** dictation, translation, text, sound, history, permissions.
-- **Choose how long to keep texts:** a week, a month, 3 months, a year or forever. File transcripts don’t expire.
-- **Keep a copy on the clipboard**, even when the text was inserted for you.
-- **Switches, radio buttons, menus and captions are the same size** in every section.
-- **Switches and buttons are centered** in rows with up to two lines of text.
-- **Click anywhere in a row**, not just on its switch or radio button.
-- **Editing on this Mac is about a quarter faster**, and Gemma models use less memory. The text itself is the same.
+- **Right ⌥ and ⌘ only.** Molva no longer gets in the way of your left-hand shortcuts. You can bring the left keys back in Settings.
+- **Translation tab.** All translations next to what was said, and a field to translate text without speaking.
+- **A useful Overview.** Words this week, which key does what, and the apps you dictate in most.
+- **Molva Pro section.** What’s included and what stays free. Pro is open to everyone in the beta.
+- **Faster editing** by about a quarter, and Gemma models use less memory.
+
+Also, you can choose how long to keep texts and download any editing model, Settings are easier to follow, and small bugs are fixed.
 
 ## 1.0b9
 
 ### Русский
-- **Расшифровку можно править прямо в Молве.** Она открывается в том же окне, а изменения сохраняются сами.
-- **Неверное имя исправляется сразу во всём тексте.** Выделите слово, нажмите на него правой кнопкой и выберите «Исправить во всём тексте». Его можно сразу запомнить в словаре.
-- **Проверка текста.** Модель находит ошибки распознавания и показывает списком, а вы принимаете или пропускаете. Сама она ничего не меняет.
-- **Видно, сколько осталось**, и пока Молва различает голоса.
-- **Кнопки моделей стоят на одних местах**, а удаление модели переехало под «i».
-- **Условия и лицензии** открываются внутри Молвы.
-- **У окна появились пределы размера**: строки не сжимаются и не растягиваются на весь экран.
+- **Расшифровку можно править прямо в Молве.** Изменения сохраняются сами.
+- **Неверное имя исправляется сразу во всём тексте.** Выделите слово, нажмите правой кнопкой и выберите «Исправить во всём тексте».
+- **Проверка текста.** Модель находит ошибки распознавания, а вы принимаете или пропускаете.
+
+Ещё стало удобнее окно и управление моделями.
 
 ### English
-- **Edit transcripts right in Molva.** They open in the same window and changes are saved automatically.
-- **Fix a misheard name everywhere at once.** Select the word, right-click it and choose “Fix Everywhere”. You can add it to the dictionary at the same time.
-- **Proofreading.** The model finds recognition mistakes and lists them for you to accept or skip. It changes nothing on its own.
-- **Time left is shown** while Molva is telling voices apart, too.
-- **Model buttons line up**, and deleting a model has moved under the “i” button.
-- **Terms and licenses** open inside Molva.
-- **The window has size limits**, so lines no longer get squeezed or stretched across the screen.
+- **Edit transcripts right in Molva.** Changes are saved automatically.
+- **Fix a misheard name everywhere at once.** Select the word, right-click it and choose “Fix Everywhere”.
+- **Proofreading.** The model finds recognition mistakes for you to accept or skip.
+
+Also, the window and model controls are easier to use.
 
 ## 1.0b8
 
 ### Русский
-- **Кто что сказал.** «Расшифровка» умеет делить запись по спикерам, а имена можно задать свои. По умолчанию выключено. На выбор две модели: Sortformer точнее и рассчитана на 2–4 человека, Community-1 подходит для больших обсуждений.
-- **Режимы для программ.** В почте один тон, в чате другой, в редакторе кода третий. Есть готовые режимы, и можно написать свой.
-- **Длинные диктовки готовы быстрее:** Молва правит их частями, пока вы говорите. Плашка показывает ход правки и сколько осталось.
+- **Кто что сказал.** «Расшифровка» умеет делить запись по спикерам, а имена можно задать свои.
+- **Режимы для программ.** В почте один тон, в чате другой, в редакторе кода третий. Можно написать свой.
+- **Длинные диктовки готовы быстрее:** Молва правит их частями, пока вы говорите.
 - **Поправки в речи.** Скажите «в среду, ой, нет, в четверг», и останется только четверг.
-- **Плашка из Liquid Glass**, контрастная к теме: тёмная в светлой, светлая в тёмной.
-- **Перевод любыми ⌘ и ⌥**, а не только правыми.
-- **Загрузка моделей видна на всех вкладках**: сколько осталось, отмена и повтор. Пока модель качается, Mac не засыпает.
-- **Понятнее о моделях:** правка текста разложена по компаниям, а сильные и слабые стороны — под кнопкой «i».
-- **Расшифровка открывается в отдельном окне**, а график диктовок показывает последние 30 дней.
-- **Новое знакомство**: Молва сразу поправит то, что вы надиктовали.
-- **Метка Pro** стоит у функций, которые после беты станут платными. Сейчас всё открыто, а диктовка и кнопка «Улучшить» останутся бесплатными.
-- **Новые условия использования:** начиная с этой версии у Молвы своя лицензия.
+- **Новые условия использования:** у Молвы своя лицензия. Функции с меткой Pro после беты станут платными, диктовка и «Улучшить» останутся бесплатными.
+
+Ещё плашка из жидкого стекла, загрузка моделей видна на всех вкладках, обновлено знакомство.
 
 ### English
-- **Who said what.** Transcripts can now be split by speaker, and you can give the speakers names. Off by default. There are two models: Sortformer is more accurate and made for 2–4 people, Community-1 suits big discussions.
-- **Modes for apps.** One tone in mail, another in chat, a third in your code editor. Use the ready-made modes or write your own.
-- **Long dictations finish sooner:** Molva edits them in parts while you speak. The panel shows progress and the time left.
+- **Who said what.** Transcripts can be split by speaker, and you can give the speakers names.
+- **Modes for apps.** One tone in mail, another in chat, a third in your code editor. You can write your own.
+- **Long dictations finish sooner:** Molva edits them in parts while you speak.
 - **Spoken corrections.** Say “on Wednesday, oh no, on Thursday” and only Thursday stays.
-- **A Liquid Glass panel** that contrasts with your theme: dark in light mode, light in dark mode.
-- **Translate with any ⌘ and ⌥**, not just the right ones.
-- **Model downloads are visible on every tab**, with time left, cancel and retry. The Mac stays awake while a model downloads.
-- **Clearer model choices:** editing models are grouped by company, with strengths and limits behind the “i” button.
-- **Transcripts open in their own window**, and the dictation chart shows the last 30 days.
-- **A new tour** in which Molva tidies up what you’ve just dictated.
-- **A Pro label** marks features that will be paid after the beta. Everything is unlocked now, and dictation and the Improve button stay free.
-- **New terms of use:** starting with this version, Molva has its own license.
+- **New terms of use:** Molva now has its own license. Features marked Pro become paid after the beta; dictation and Improve stay free.
+
+Also, a Liquid Glass panel, model downloads visible on every tab, and an updated tour.
 
 ## 1.0b7
 
